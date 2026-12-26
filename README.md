@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/header.svg" alt="João Pedro de Paiva Campos — desenvolvimento web" width="100%">
+<img src="./assets/header.svg" alt="João Pedro de Paiva Campos — desenvolvimento web" width="100%">
 
 <a href="#sobre-mim">Sobre mim</a> &nbsp;·&nbsp;
 <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
