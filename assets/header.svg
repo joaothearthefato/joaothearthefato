@@ -1,116 +1,46 @@
- <div align="center">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 280"
+     width="900"
+     height="280"
+     role="img"
+     aria-labelledby="title desc">
+  <title id="title">João Pedro de Paiva Campos</title>
+  <desc id="desc">Cabeçalho com o nome, desenvolvimento web e o ideograma 極真 sobre um círculo vermelho, em fundo preto.</desc>
 
-<img src="assets/header.svg" alt="João Pedro de Paiva Campos — desenvolvimento web, front-end e back-end. Jacareí, SP." width="100%">
+  <rect width="900" height="280" fill="#1B1B1B"/>
+  <rect x="0" y="0" width="6" height="280" fill="#B7282E"/>
 
-<a href="#sobre-mim">Sobre mim</a> &nbsp;·&nbsp;
-<a href="#projetos">Projetos</a> &nbsp;·&nbsp;
-<a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
-<a href="#contato">Contato</a>
+  <!-- Selo -->
+  <circle cx="770" cy="140" r="100" fill="#B7282E"/>
+  <g fill="#1B1B1B"
+     font-family="'Noto Serif JP', 'Yu Mincho', 'MS Mincho', serif"
+     font-size="88"
+     font-weight="700"
+     text-anchor="middle">
+    <text x="770" y="128">極</text>
+    <text x="770" y="214">真</text>
+  </g>
 
-</div>
+  <!-- Texto -->
+  <text x="60" y="82"
+        fill="#B7282E"
+        font-family="Helvetica Neue, Arial, sans-serif"
+        font-size="13"
+        letter-spacing="4">JACAREÍ · SP · BRASIL</text>
 
-<a id="sobre-mim"></a>
+  <g fill="#E5E5E5"
+     font-family="Georgia, 'Times New Roman', serif">
+    <text x="60" y="142" font-size="40" font-weight="700">João Pedro</text>
+    <text x="60" y="190" font-size="40" font-weight="400">de Paiva Campos</text>
+  </g>
 
-## Oi, eu sou o João Pedro 👋
+  <line x1="60" y1="212" x2="260" y2="212"
+        stroke="#F5D67B" stroke-width="1.5"/>
 
-Sou de Jacareí (SP), estudante de Desenvolvimento de Sistemas no SESI/SENAI e futuro desenvolvedor web. Gosto de programar, desenhar interfaces e encontrar maneiras de transformar uma ideia em algo que realmente funcione.
-
-Meu interesse por programação vai além de escrever código. Curto entender como as partes de uma aplicação se conectam, desde a estrutura do banco de dados e a lógica do back-end até os detalhes da interface. Também gosto de design, edição de vídeo e cultura oriental — especialmente tudo que envolve o Japão e o karatê Kyokushin.
-
-Estou buscando minha primeira oportunidade como desenvolvedor web júnior, onde possa contribuir com o que já aprendi e ganhar experiência trabalhando em projetos reais.
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-<a id="projetos"></a>
-
-## Projetos
-
-### 🥋 Oyama Hub
-
-<a href="https://github.com/joaothearthefato/Oyama-Hub">
-  <img src="assets/oyama-card.svg" alt="Oyama Hub — plataforma de apoio aos praticantes de Kyokushin." width="100%">
-</a>
-
-O Oyama Hub é um projeto desenvolvido em grupo durante o curso técnico. A ideia é reunir, em um só lugar, recursos úteis para quem pratica Kyokushin: registro de treinos, acompanhamento da evolução e acesso a conteúdos sobre Katas e Kihons. O nome homenageia Masutatsu Oyama, fundador do estilo.
-
-Foi uma oportunidade de trabalhar com diferentes partes de uma aplicação web e entender melhor como elas se integram.
-
-**Tecnologias:** PHP, MySQL, HTML, CSS e JavaScript.
-
-Entre os recursos e componentes do projeto estão:
-
-- Autenticação, cadastro e recuperação de senha por token.
-- Área do aluno para registrar treinos.
-- Painel administrativo separado e API própria.
-- Proteção contra CSRF no painel administrativo e na API correspondente.
-- Estrutura de banco de dados com schema e migrations.
-- Smoke tests para verificar sintaxe, arquivos críticos e possíveis credenciais expostas.
-
-Se quiser conhecer melhor a organização do código, vale conferir a [documentação de arquitetura](https://github.com/joaothearthefato/Oyama-Hub/blob/main/docs/architecture.md).
-
-<details>
-<summary><b>Como o projeto está organizado</b></summary>
-
-| Diretório | Responsabilidade |
-|---|---|
-| `php/` | Entrada pública, autenticação, infraestrutura e administração |
-| `dashboard/` | Área do aluno e handlers |
-| `includes/` | Componentes PHP compartilhados |
-| `css/`, `js/`, `img/` | Recursos da interface |
-| `database/` | Schema e migrations |
-| `uploads/` | Arquivos enviados pelos usuários |
-| `tests/` | Testes automatizados de verificação |
-| `docs/` | Arquitetura, deploy e auditoria |
-| `legacy/` | Arquivos antigos mantidos para consulta |
-
-</details>
-
-### 🎲 ROMUS
-
-Também estou desenvolvendo o [ROMUS](https://github.com/joaothearthefato/Romus), um projeto voltado para RPG, criado para um amigo. É outra oportunidade de explorar ideias próprias, pensar na organização de funcionalidades e continuar praticando desenvolvimento.
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-<a id="tecnologias"></a>
-
-## Tecnologias e aprendizado
-
-<img src="assets/stack.svg" alt="Tecnologias: HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub, Trello, Scrum, Kanban, Figma e After Effects." width="100%">
-
-No dia a dia dos projetos, trabalho principalmente com **HTML, CSS, JavaScript, PHP e MySQL**. Também utilizo Git e GitHub para versionamento, e Trello para organizar tarefas com práticas de Scrum e Kanban.
-
-Tenho interesse em unir desenvolvimento e design, por isso também utilizo Figma e After Effects.
-
-Atualmente, estou aprofundando meus conhecimentos em segurança de aplicações web, incluindo validação de entradas, XSS, SQL Injection e CSRF. Também venho estudando acessibilidade, boas práticas de UX e deploy de aplicações PHP/MySQL.
-
-Minha formação técnica começou em janeiro de 2025 e tem conclusão prevista para dezembro de 2026. É nesse período que venho construindo a base que quero levar para minha carreira profissional.
-
-<details>
-<summary><b>Um pouco mais sobre mim</b></summary>
-
-- **Localização:** Jacareí, São Paulo, Brasil.
-- **Formação:** Técnico em Desenvolvimento de Sistemas — SESI/SENAI.
-- **Idiomas:** português nativo e inglês intermediário/avançado.
-- **Interesses:** desenvolvimento web, design, edição de vídeo, cultura oriental e Kyokushin.
-
-</details>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-<a id="contato"></a>
-
-## Vamos conversar?
-
-Estou aberto a oportunidades júnior, feedbacks sobre meus projetos e conversas com pessoas que também curtem tecnologia e design.
-
-<div align="center">
-
-<a href="mailto:joao.paiva.campos2016@gmail.com"><img src="assets/btn-email.svg" alt="Enviar e-mail" height="48"></a>
-<a href="https://br.linkedin.com/in/joaopedrodepaivacampos"><img src="assets/btn-linkedin.svg" alt="Meu LinkedIn" height="48"></a>
-<a href="https://github.com/joaothearthefato"><img src="assets/btn-github.svg" alt="Meu GitHub" height="48"></a>
-
-<br>
-
-<sub>押忍 — Osu. 🥋</sub>
-
-</div>
+  <text x="60" y="240"
+        fill="#E5E5E5"
+        fill-opacity="0.75"
+        font-family="Helvetica Neue, Arial, sans-serif"
+        font-size="15">Desenvolvimento web · front-end e back-end</text>
+</svg>
