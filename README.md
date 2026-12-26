@@ -4,7 +4,8 @@
 
 <a href="#sobre-mim">Sobre mim</a> &nbsp;·&nbsp;
 <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
-<a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
+ <a href="#competencias">Competências</a> &nbsp;·&nbsp;
+ <a href="#formacao">Formação</a> &nbsp;·&nbsp;
 <a href="#contato">Contato</a>
 
 </div>
@@ -13,15 +14,15 @@
 
 ## Oi, eu sou o João Pedro 👋
 
-Sou de Jacareí (SP), formado no Ensino Médio Técnico em Desenvolvimento de Sistemas pelo SESI/SENAI e interessado em desenvolvimento web.
+ Sou de Jacareí (SP) e atuo como **Desenvolvedor Web Júnior**, com foco em front-end e interesse em back-end e desenvolvimento full stack.
 
-Gosto de programar, desenhar interfaces e encontrar maneiras de transformar uma ideia em algo que realmente funcione.
+ Concluí o Ensino Médio Técnico em Desenvolvimento de Sistemas pelo SESI/SENAI, com base em programação, bancos de dados relacionais, redes, Internet das Coisas, testes e engenharia de software.
 
-Meu interesse por programação vai além de escrever código. Curto entender como as partes de uma aplicação se conectam, desde a estrutura do banco de dados e a lógica do back-end até os detalhes da interface.
+ Tenho experiência prática em um projeto acadêmico desenvolvido em equipe com **HTML5, CSS3, JavaScript, PHP e MySQL**, organizado com Scrum e Kanban. Minha atuação envolve criação de interfaces, estruturação de banco de dados, documentação e testes de qualidade.
 
-Também gosto de design, edição de vídeo e cultura oriental — especialmente tudo que envolve o Japão e o karatê Kyokushin.
+ Busco unir programação e design para criar interfaces responsivas e acessíveis, com atenção à segurança de aplicações web.
 
-Estou buscando minha primeira oportunidade como desenvolvedor web júnior, onde possa contribuir com o que já aprendi e ganhar experiência trabalhando em projetos reais.
+ Idiomas: português nativo e inglês intermediário a avançado.
 
 <img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/divider.svg" alt="" width="100%">
 
@@ -35,71 +36,52 @@ Estou buscando minha primeira oportunidade como desenvolvedor web júnior, onde 
 <img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/oyama-card.svg" alt="Oyama Hub — plataforma de apoio aos praticantes de Kyokushin." width="100%">
 </a>
 
-O Oyama Hub é um projeto desenvolvido em grupo durante o curso técnico. A ideia é reunir, em um só lugar, recursos úteis para quem pratica Kyokushin: registro de treinos, acompanhamento da evolução e acesso a conteúdos sobre Katas e Kihons. O nome homenageia Masutatsu Oyama, fundador do estilo.
+ Plataforma web acadêmica desenvolvida em equipe para praticantes de Karatê Kyokushin organizarem treinos, estudarem Katas e Kihons e acompanharem sua evolução por graduação.
 
-Foi uma oportunidade de trabalhar com diferentes partes de uma aplicação web e entender melhor como elas se integram.
+ **Tecnologias:** HTML5, CSS3, JavaScript, PHP, MySQL, Git e Trello.
 
-**Tecnologias:** PHP, MySQL, HTML, CSS e JavaScript.
+ - Estruturei o banco de dados e participei da criação das telas, documentação e testes de qualidade.
+ - Implementação de login com hash de senhas e proteção CSRF.
+ - Painel do aluno e área administrativa.
+ - Ajuste de tamanho de fonte, alto contraste, redução de animações e leitura por voz.
+ - Interface responsiva com temas claro e escuro.
 
-Entre os recursos e componentes do projeto estão:
-
-- Autenticação, cadastro e recuperação de senha por token.
-- Área do aluno para registrar treinos.
-- Painel administrativo separado e API própria.
-- Proteção contra CSRF no painel administrativo e na API correspondente.
-- Estrutura de banco de dados com schema e migrations.
-- Smoke tests para verificar sintaxe, arquivos críticos e possíveis credenciais expostas.
-
-Confira também a [documentação de arquitetura](https://github.com/joaothearthefato/Oyama-Hub/blob/main/docs/architecture.md).
-
-<details>
-<summary><b>Como o projeto está organizado</b></summary>
-
-| Diretório | Responsabilidade |
-|---|---|
-| `php/` | Entrada pública, autenticação, infraestrutura e administração |
-| `dashboard/` | Área do aluno e handlers |
-| `includes/` | Componentes PHP compartilhados |
-| `css/`, `js/`, `img/` | Recursos da interface |
-| `database/` | Schema e migrations |
-| `uploads/` | Arquivos enviados pelos usuários |
-| `tests/` | Testes automatizados de verificação |
-| `docs/` | Arquitetura, deploy e auditoria |
-| `legacy/` | Arquivos antigos mantidos para consulta |
-
-</details>
-
-### 🎲 ROMUS
-
-Também estou desenvolvendo o [ROMUS](https://github.com/joaothearthefato/Romus), um projeto voltado para RPG, criado para um amigo.
-
-É outra oportunidade de explorar ideias próprias, pensar na organização de funcionalidades e continuar praticando desenvolvimento.
+ <a href="https://github.com/joaothearthefato/Oyama-Hub">Ver projeto no GitHub →</a>
 
 <img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/divider.svg" alt="" width="100%">
 
-<a id="tecnologias"></a>
+ <a id="competencias"></a>
 
-## Tecnologias e aprendizado
+ ## Competências técnicas
 
 <img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/stack.svg" alt="HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub, Trello, Scrum, Kanban, Figma e After Effects." width="100%">
 
-No dia a dia dos projetos, trabalho principalmente com **HTML, CSS, JavaScript, PHP e MySQL**. Também utilizo Git e GitHub para versionamento, e Trello para organizar tarefas com práticas de Scrum e Kanban.
+ - **Desenvolvimento:** HTML5, CSS3, JavaScript ES6+, PHP, MySQL e noções de React.
+ - **Ferramentas e métodos:** Git, GitHub, Trello, Scrum e Kanban.
+ - **Design e mídia:** Figma, Photoshop, edição de vídeo e After Effects avançado.
+ - **Segurança e acessibilidade:** interesse em proteção de aplicações web, recursos de acessibilidade e práticas de UX.
+ - **Escritório:** Excel básico e organização de planilhas.
 
-Tenho interesse em unir desenvolvimento e design, por isso também utilizo Figma e After Effects.
+ <img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/divider.svg" alt="" width="100%">
 
-Atualmente, estou aprofundando meus conhecimentos em segurança de aplicações web, incluindo validação de entradas, XSS, SQL Injection e CSRF. Também venho estudando acessibilidade, boas práticas de UX e deploy de aplicações PHP/MySQL.
+ <a id="formacao"></a>
 
-Minha formação técnica começou em janeiro de 2025 e foi concluída em dezembro de 2026. É nesse período que construí a base que quero levar para minha carreira profissional.
+ ## Formação e cursos
 
-<details>
-<summary><b>Um pouco mais sobre mim</b></summary>
+ ### Formação técnica
 
-- **Localização:** Jacareí, São Paulo, Brasil.
-- **Formação:** Técnico em Desenvolvimento de Sistemas — SESI/SENAI.
-- **Idiomas:** português nativo e inglês intermediário/avançado.
-- **Interesses:** desenvolvimento web, design, edição de vídeo, cultura oriental e Kyokushin.
+ **Ensino Médio Técnico em Desenvolvimento de Sistemas**  
+ SESI / SENAI — conclusão em dezembro de 2026 | 1.200 horas
 
-</details>
+ Conteúdos: lógica de programação, bancos de dados relacionais, redes, IoT, testes e engenharia de software.
+
+ ### Cursos complementares
+
+ - **Introduction to Cybersecurity** — Cisco, março de 2026
+ - **Por Dentro da Segurança Cibernética** — SENAI-SP, março de 2025
+ - **Excel Básico** — SENAI-SP, março de 2025
+
+ <img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/timeline.svg" alt="Linha do tempo da formação técnica e do próximo objetivo profissional." width="100%">
 
 <img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/divider.svg" alt="" width="100%">
 
