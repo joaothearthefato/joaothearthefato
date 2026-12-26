@@ -1,36 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiYWVjYjIxZi1hZmRkLTRiZDEtYTBjMy1mYWRlNzFiN2UxNjcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaArco6T+z+eR7ZeM5BgEb78AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowZWRjZjVjZi0xZDgxLTRmYTYtODdmZC1mNzE5MGJjNjFiNGVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9YjLno8j3upAIqtfkp40NwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggUtZDMdRh8D1wmMbdbY4Q++NOJuGjdAlHZQ/qv5zdQWekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJReNqVrrpgRnclEmwZm9t4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCBx8Fl7Krhs6xpNyhlQXcw2S6bYwc4RZFUKt4MjWPulFGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBi3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJhZWNiMjFmLWFmZGQtNGJkMS1hMGMzLWZhZGU3MWI3ZTE2Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjYzOGEzOGE4LTAyYzYtNDJiYi04NGYxLTk4MWM2NGUyMTI4YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBS1kMx1GHwPXCYxt1tjhD7404m4aN0CUdlD+q/nN1BZ6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggOoMJzCIgT1TyVcb6sWPi3vK1r79KAHQWdWm4ZXBAYx6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggX+2zGNAHordNJwPAxVRW8T4RnGoXPzINe4U6DWRAEVV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDRV9QPthAL5Ybua0YcWyZcCnZupRsycuiWqMTaKoMWUXdj1nLvGR8Wm9ahOhstN1f34I3Rj2O/QfuBr/E1oBQk=</c2pa:manifest></metadata>
-  <title id="t">João Pedro de Paiva Campos</title>
-  <desc id="d">Cabeçalho com o nome, a área de atuação (desenvolvimento web) e o ideograma 極真 sobre um círculo vermelho, em fundo preto.</desc>
-  <style>
-    .serif { font-family: "Noto Serif", "Source Serif Pro", Georgia, "Times New Roman", serif; }
-    .jp    { font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "MS Mincho", "Noto Serif CJK JP", serif; }
-    .sans  { font-family: "Helvetica Neue", Arial, sans-serif; }
-    .name  { opacity: 0; animation: in 1.1s ease-out .2s forwards; }
-    .sub   { opacity: 0; animation: in 1.1s ease-out .7s forwards; }
-    .rule  { stroke-dasharray: 260; stroke-dashoffset: 260; animation: draw 1.2s ease-out .4s forwards; }
-    @keyframes in   { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-    @keyframes draw { to { stroke-dashoffset: 0; } }
-    @media (prefers-reduced-motion: reduce) {
-      .name, .sub { animation: none; opacity: 1; }
-      .rule { animation: none; stroke-dashoffset: 0; }
-    }
-  </style>
-  <rect width="900" height="280" fill="#1B1B1B"/>
-  <rect x="0" y="0" width="6" height="280" fill="#B7282E"/>
+ <div align="center">
 
-  <!-- selo -->
-  <circle cx="770" cy="140" r="100" fill="#B7282E"/>
-  <g class="jp" fill="#1B1B1B" font-size="88" font-weight="700" text-anchor="middle">
-    <text x="770" y="128">極</text>
-    <text x="770" y="214">真</text>
-  </g>
+<img src="assets/header.svg" alt="João Pedro de Paiva Campos — desenvolvimento web, front-end e back-end. Jacareí, SP." width="100%">
 
-  <!-- texto -->
-  <text class="sans" x="60" y="82" fill="#B7282E" font-size="13" letter-spacing="4">JACAREÍ · SP · BRASIL</text>
-  <g class="name">
-    <text class="serif" x="60" y="142" fill="#E5E5E5" font-size="40" font-weight="700">João Pedro</text>
-    <text class="serif" x="60" y="190" fill="#E5E5E5" font-size="40" font-weight="400">de Paiva Campos</text>
-  </g>
-  <line class="rule" x1="60" y1="212" x2="260" y2="212" stroke="#F5D67B" stroke-width="1.5"/>
-  <text class="sub sans" x="60" y="240" fill="#E5E5E5" fill-opacity=".75" font-size="15">Desenvolvimento web · front-end e back-end</text>
-</svg>
+<a href="#sobre-mim">Sobre mim</a> &nbsp;·&nbsp;
+<a href="#projetos">Projetos</a> &nbsp;·&nbsp;
+<a href="#tecnologias">Tecnologias</a> &nbsp;·&nbsp;
+<a href="#contato">Contato</a>
+
+</div>
+
+<a id="sobre-mim"></a>
+
+## Oi, eu sou o João Pedro 👋
+
+Sou de Jacareí (SP), estudante de Desenvolvimento de Sistemas no SESI/SENAI e futuro desenvolvedor web. Gosto de programar, desenhar interfaces e encontrar maneiras de transformar uma ideia em algo que realmente funcione.
+
+Meu interesse por programação vai além de escrever código. Curto entender como as partes de uma aplicação se conectam, desde a estrutura do banco de dados e a lógica do back-end até os detalhes da interface. Também gosto de design, edição de vídeo e cultura oriental — especialmente tudo que envolve o Japão e o karatê Kyokushin.
+
+Estou buscando minha primeira oportunidade como desenvolvedor web júnior, onde possa contribuir com o que já aprendi e ganhar experiência trabalhando em projetos reais.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+<a id="projetos"></a>
+
+## Projetos
+
+### 🥋 Oyama Hub
+
+<a href="https://github.com/joaothearthefato/Oyama-Hub">
+  <img src="assets/oyama-card.svg" alt="Oyama Hub — plataforma de apoio aos praticantes de Kyokushin." width="100%">
+</a>
+
+O Oyama Hub é um projeto desenvolvido em grupo durante o curso técnico. A ideia é reunir, em um só lugar, recursos úteis para quem pratica Kyokushin: registro de treinos, acompanhamento da evolução e acesso a conteúdos sobre Katas e Kihons. O nome homenageia Masutatsu Oyama, fundador do estilo.
+
+Foi uma oportunidade de trabalhar com diferentes partes de uma aplicação web e entender melhor como elas se integram.
+
+**Tecnologias:** PHP, MySQL, HTML, CSS e JavaScript.
+
+Entre os recursos e componentes do projeto estão:
+
+- Autenticação, cadastro e recuperação de senha por token.
+- Área do aluno para registrar treinos.
+- Painel administrativo separado e API própria.
+- Proteção contra CSRF no painel administrativo e na API correspondente.
+- Estrutura de banco de dados com schema e migrations.
+- Smoke tests para verificar sintaxe, arquivos críticos e possíveis credenciais expostas.
+
+Se quiser conhecer melhor a organização do código, vale conferir a [documentação de arquitetura](https://github.com/joaothearthefato/Oyama-Hub/blob/main/docs/architecture.md).
+
+<details>
+<summary><b>Como o projeto está organizado</b></summary>
+
+| Diretório | Responsabilidade |
+|---|---|
+| `php/` | Entrada pública, autenticação, infraestrutura e administração |
+| `dashboard/` | Área do aluno e handlers |
+| `includes/` | Componentes PHP compartilhados |
+| `css/`, `js/`, `img/` | Recursos da interface |
+| `database/` | Schema e migrations |
+| `uploads/` | Arquivos enviados pelos usuários |
+| `tests/` | Testes automatizados de verificação |
+| `docs/` | Arquitetura, deploy e auditoria |
+| `legacy/` | Arquivos antigos mantidos para consulta |
+
+</details>
+
+### 🎲 ROMUS
+
+Também estou desenvolvendo o [ROMUS](https://github.com/joaothearthefato/Romus), um projeto voltado para RPG, criado para um amigo. É outra oportunidade de explorar ideias próprias, pensar na organização de funcionalidades e continuar praticando desenvolvimento.
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+<a id="tecnologias"></a>
+
+## Tecnologias e aprendizado
+
+<img src="assets/stack.svg" alt="Tecnologias: HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub, Trello, Scrum, Kanban, Figma e After Effects." width="100%">
+
+No dia a dia dos projetos, trabalho principalmente com **HTML, CSS, JavaScript, PHP e MySQL**. Também utilizo Git e GitHub para versionamento, e Trello para organizar tarefas com práticas de Scrum e Kanban.
+
+Tenho interesse em unir desenvolvimento e design, por isso também utilizo Figma e After Effects.
+
+Atualmente, estou aprofundando meus conhecimentos em segurança de aplicações web, incluindo validação de entradas, XSS, SQL Injection e CSRF. Também venho estudando acessibilidade, boas práticas de UX e deploy de aplicações PHP/MySQL.
+
+Minha formação técnica começou em janeiro de 2025 e tem conclusão prevista para dezembro de 2026. É nesse período que venho construindo a base que quero levar para minha carreira profissional.
+
+<details>
+<summary><b>Um pouco mais sobre mim</b></summary>
+
+- **Localização:** Jacareí, São Paulo, Brasil.
+- **Formação:** Técnico em Desenvolvimento de Sistemas — SESI/SENAI.
+- **Idiomas:** português nativo e inglês intermediário/avançado.
+- **Interesses:** desenvolvimento web, design, edição de vídeo, cultura oriental e Kyokushin.
+
+</details>
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+<a id="contato"></a>
+
+## Vamos conversar?
+
+Estou aberto a oportunidades júnior, feedbacks sobre meus projetos e conversas com pessoas que também curtem tecnologia e design.
+
+<div align="center">
+
+<a href="mailto:joao.paiva.campos2016@gmail.com"><img src="assets/btn-email.svg" alt="Enviar e-mail" height="48"></a>
+<a href="https://br.linkedin.com/in/joaopedrodepaivacampos"><img src="assets/btn-linkedin.svg" alt="Meu LinkedIn" height="48"></a>
+<a href="https://github.com/joaothearthefato"><img src="assets/btn-github.svg" alt="Meu GitHub" height="48"></a>
+
+<br>
+
+<sub>押忍 — Osu. 🥋</sub>
+
+</div>
