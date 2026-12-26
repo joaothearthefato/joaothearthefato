@@ -9,6 +9,8 @@
 
 </div>
 
+<a id="sobre-mim"></a>
+
 ## Oi, eu sou o João Pedro 👋
 
 Sou de Jacareí (SP), estudante de Desenvolvimento de Sistemas no SESI/SENAI e futuro desenvolvedor web. Gosto de programar, desenhar interfaces e encontrar maneiras de transformar uma ideia em algo que realmente funcione.
@@ -18,6 +20,8 @@ Meu interesse por programação vai além de escrever código. Curto entender co
 Estou buscando minha primeira oportunidade como desenvolvedor web júnior, onde possa contribuir com o que já aprendi e ganhar experiência trabalhando em projetos reais.
 
 <img src="assets/divider.svg" alt="" width="100%">
+
+<a id="projetos"></a>
 
 ## Projetos
 
@@ -67,6 +71,8 @@ Também estou desenvolvendo o [ROMUS](https://github.com/joaothearthefato/Romus)
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+<a id="tecnologias"></a>
+
 ## Tecnologias e aprendizado
 
 <img src="assets/stack.svg" alt="Tecnologias: HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub, Trello, Scrum, Kanban, Figma e After Effects." width="100%">
@@ -90,6 +96,8 @@ Minha formação técnica começou em janeiro de 2025 e tem conclusão prevista 
 </details>
 
 <img src="assets/divider.svg" alt="" width="100%">
+
+<a id="contato"></a>
 
 ## Vamos conversar?
 
