@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="assets/header.svg" alt="João Pedro de Paiva Campos — desenvolvimento web, front-end e back-end. Jacareí, SP." width="100%">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/header.svg" alt="João Pedro de Paiva Campos — desenvolvimento web" width="100%">
 
 <a href="#sobre-mim">Sobre mim</a> &nbsp;·&nbsp;
 <a href="#projetos">Projetos</a> &nbsp;·&nbsp;
@@ -13,13 +13,17 @@
 
 ## Oi, eu sou o João Pedro 👋
 
-Sou de Jacareí (SP), estudante de Desenvolvimento de Sistemas no SESI/SENAI e futuro desenvolvedor web. Gosto de programar, desenhar interfaces e encontrar maneiras de transformar uma ideia em algo que realmente funcione.
+Sou de Jacareí (SP), formado no Ensino Médio Técnico em Desenvolvimento de Sistemas pelo SESI/SENAI e interessado em desenvolvimento web.
 
-Meu interesse por programação vai além de escrever código. Curto entender como as partes de uma aplicação se conectam, desde a estrutura do banco de dados e a lógica do back-end até os detalhes da interface. Também gosto de design, edição de vídeo e cultura oriental — especialmente tudo que envolve o Japão e o karatê Kyokushin.
+Gosto de programar, desenhar interfaces e encontrar maneiras de transformar uma ideia em algo que realmente funcione.
+
+Meu interesse por programação vai além de escrever código. Curto entender como as partes de uma aplicação se conectam, desde a estrutura do banco de dados e a lógica do back-end até os detalhes da interface.
+
+Também gosto de design, edição de vídeo e cultura oriental — especialmente tudo que envolve o Japão e o karatê Kyokushin.
 
 Estou buscando minha primeira oportunidade como desenvolvedor web júnior, onde possa contribuir com o que já aprendi e ganhar experiência trabalhando em projetos reais.
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/divider.svg" alt="" width="100%">
 
 <a id="projetos"></a>
 
@@ -28,7 +32,7 @@ Estou buscando minha primeira oportunidade como desenvolvedor web júnior, onde 
 ### 🥋 Oyama Hub
 
 <a href="https://github.com/joaothearthefato/Oyama-Hub">
-  <img src="assets/oyama-card.svg" alt="Oyama Hub — plataforma de apoio aos praticantes de Kyokushin." width="100%">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/oyama-card.svg" alt="Oyama Hub — plataforma de apoio aos praticantes de Kyokushin." width="100%">
 </a>
 
 O Oyama Hub é um projeto desenvolvido em grupo durante o curso técnico. A ideia é reunir, em um só lugar, recursos úteis para quem pratica Kyokushin: registro de treinos, acompanhamento da evolução e acesso a conteúdos sobre Katas e Kihons. O nome homenageia Masutatsu Oyama, fundador do estilo.
@@ -46,7 +50,7 @@ Entre os recursos e componentes do projeto estão:
 - Estrutura de banco de dados com schema e migrations.
 - Smoke tests para verificar sintaxe, arquivos críticos e possíveis credenciais expostas.
 
-Se quiser conhecer melhor a organização do código, vale conferir a [documentação de arquitetura](https://github.com/joaothearthefato/Oyama-Hub/blob/main/docs/architecture.md).
+Confira também a [documentação de arquitetura](https://github.com/joaothearthefato/Oyama-Hub/blob/main/docs/architecture.md).
 
 <details>
 <summary><b>Como o projeto está organizado</b></summary>
@@ -67,15 +71,17 @@ Se quiser conhecer melhor a organização do código, vale conferir a [documenta
 
 ### 🎲 ROMUS
 
-Também estou desenvolvendo o [ROMUS](https://github.com/joaothearthefato/Romus), um projeto voltado para RPG, criado para um amigo. É outra oportunidade de explorar ideias próprias, pensar na organização de funcionalidades e continuar praticando desenvolvimento.
+Também estou desenvolvendo o [ROMUS](https://github.com/joaothearthefato/Romus), um projeto voltado para RPG, criado para um amigo.
 
-<img src="assets/divider.svg" alt="" width="100%">
+É outra oportunidade de explorar ideias próprias, pensar na organização de funcionalidades e continuar praticando desenvolvimento.
+
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/divider.svg" alt="" width="100%">
 
 <a id="tecnologias"></a>
 
 ## Tecnologias e aprendizado
 
-<img src="assets/stack.svg" alt="Tecnologias: HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub, Trello, Scrum, Kanban, Figma e After Effects." width="100%">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/stack.svg" alt="HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub, Trello, Scrum, Kanban, Figma e After Effects." width="100%">
 
 No dia a dia dos projetos, trabalho principalmente com **HTML, CSS, JavaScript, PHP e MySQL**. Também utilizo Git e GitHub para versionamento, e Trello para organizar tarefas com práticas de Scrum e Kanban.
 
@@ -83,7 +89,7 @@ Tenho interesse em unir desenvolvimento e design, por isso também utilizo Figma
 
 Atualmente, estou aprofundando meus conhecimentos em segurança de aplicações web, incluindo validação de entradas, XSS, SQL Injection e CSRF. Também venho estudando acessibilidade, boas práticas de UX e deploy de aplicações PHP/MySQL.
 
-Minha formação técnica começou em janeiro de 2025 e tem conclusão prevista para dezembro de 2026. É nesse período que venho construindo a base que quero levar para minha carreira profissional.
+Minha formação técnica começou em janeiro de 2025 e foi concluída em dezembro de 2026. É nesse período que construí a base que quero levar para minha carreira profissional.
 
 <details>
 <summary><b>Um pouco mais sobre mim</b></summary>
@@ -95,7 +101,7 @@ Minha formação técnica começou em janeiro de 2025 e tem conclusão prevista 
 
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/divider.svg" alt="" width="100%">
 
 <a id="contato"></a>
 
@@ -105,9 +111,15 @@ Estou aberto a oportunidades júnior, feedbacks sobre meus projetos e conversas 
 
 <div align="center">
 
-<a href="mailto:joao.paiva.campos2016@gmail.com"><img src="assets/btn-email.svg" alt="Enviar e-mail" height="48"></a>
-<a href="https://br.linkedin.com/in/joaopedrodepaivacampos"><img src="assets/btn-linkedin.svg" alt="Meu LinkedIn" height="48"></a>
-<a href="https://github.com/joaothearthefato"><img src="assets/btn-github.svg" alt="Meu GitHub" height="48"></a>
+<a href="mailto:joao.paiva.campos2016@gmail.com">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/btn-email.svg" alt="Enviar e-mail" height="48">
+</a>
+<a href="https://br.linkedin.com/in/joaopedrodepaivacampos">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/btn-linkedin.svg" alt="LinkedIn" height="48">
+</a>
+<a href="https://github.com/joaothearthefato">
+<img src="https://raw.githubusercontent.com/joaothearthefato/joaothearthefato/main/assets/btn-github.svg" alt="GitHub" height="48">
+</a>
 
 <br>
 
